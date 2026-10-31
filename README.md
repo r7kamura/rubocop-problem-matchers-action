@@ -1,5 +1,8 @@
 # rubocop-problem-matchers-action
 
+> [!NOTE]
+> This project is archived because RuboCop now officially supports this feature with its built-in GitHub Actions formatter (`rubocop --format github`), so this action is no longer needed.
+
 GitHub Action to setup [Problem Matchers](https://github.com/actions/toolkit/blob/1cc56db0ff126f4d65aeb83798852e02a2c180c3/docs/problem-matchers.md) for [RuboCop](https://github.com/rubocop-hq/rubocop).
 
 ## Usage
